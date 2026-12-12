@@ -1,108 +1,188 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,45:1e40af,100:06b6d4&text=Tharun%20Kumar%20S&fontColor=ffffff&fontSize=43&fontAlignY=35&animation=fadeIn&desc=Backend%20Developer%20%7C%20Aspiring%20AI%20Engineer&descSize=19&descAlignY=59" width="100%" alt="Tharun Kumar S — Backend Developer and Aspiring AI Engineer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=700&color=38BDF8&center=true&vCenter=true&repeat=true&width=850&height=48&lines=Backend+engineering+%2B+AI+engineering;Building+APIs%2C+services+%26+intelligent+applications;Python+%7C+FastAPI+%7C+Machine+Learning;Learning+in+public.+Shipping+real+projects." alt="Animated developer introduction" />
-
-<a href="https://github.com/tharunkumar-77?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
-<a href="https://stock-analyzer-live-1.onrender.com/"><img src="https://img.shields.io/badge/Live_Stock_Analyzer-0369a1?style=for-the-badge&logo=render&logoColor=white" alt="Try live stock analyzer"/></a>
-
-<br/><br/>
-
-<img src="./assets/dev-terminal.svg" width="98%" alt="Animated terminal: backend development, AI engineering learning path, and building projects" />
-
-</div>
-
-## 👋 About Me
-
-I'm **Tharun**, an **AI & Machine Learning undergraduate** focused on growing as a **backend developer** and working toward **AI engineering**.
-
-I enjoy taking an idea from an API endpoint to a working application. My current strength is **Python-backed applications**; I'm actively learning how to build reliable systems that **integrate and serve ML/AI capabilities**. I'm here to show actual projects and steady progress, not claim expertise I haven't earned yet.
-
-- ⚙️ **Backend focus:** APIs, authentication, databases, testing, and deployment
-- 🤖 **AI direction:** applied ML, model integration, inference, and eventually MLOps
-- 🧩 **Engineering habits:** DSA, debugging, clean code, and system design
-- 🚀 **Goal:** build useful products where dependable backend engineering meets intelligent features
-
-## 🔄 Backend × AI: The Direction
-
-<div align="center">
-
-<img src="./assets/backend-ai-flow.svg" width="98%" alt="Animated backend API to AI/ML layer to real applications pipeline"/>
-
-</div>
-
-## 🛠️ Technologies I Work With
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Python, Java, C++, JavaScript, HTML, CSS" />
-
-**Backend & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,docker,git,github,vscode&theme=dark" alt="FastAPI, Flask, PostgreSQL, Docker, Git, GitHub, VS Code" />
-
-**Data & ML**
+<a href="https://github.com/tharunkumar-77">
+  <img src="./assets/purple/hero.svg" width="100%" alt="Tharun Kumar S - animated purple pixel-art night city profile banner" />
+</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=D8A4F4&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+Aspiring+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
+
+<br/>
+
+<a href="https://github.com/tharunkumar-77?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore_Repositories-261039?style=for-the-badge&logo=github&logoColor=white&labelColor=5B2776" /></a>
+<a href="https://stock-analyzer-live-1.onrender.com/"><img alt="Live Stock Analyzer" src="https://img.shields.io/badge/Live_Stock_Analyzer-261039?style=for-the-badge&logo=render&logoColor=white&labelColor=5B2776" /></a>
 
 </div>
 
-## 🚀 Selected Projects
+---
 
-| Project | What I built | Relevant skills |
-| :-- | :-- | :-- |
-| 💳 **[PayForge](https://github.com/tharunkumar-77/PayForge_live)** | Payment and wallet backend with authentication, transactions, and tests | **FastAPI**, Python, backend |
-| 📈 **[Stock Analyzer](https://github.com/tharunkumar-77/Stock-Analyzer-live)** | Stock research app with charts and FinBERT sentiment features · **[Live demo](https://stock-analyzer-live-1.onrender.com/)** | **Flask**, pandas, AI integration |
-| 🧠 **[Client Intelligence](https://github.com/tharunkumar-77/Client_intelligence)** | Client intake, segmentation, and AI-assisted workflows | **Flask**, PostgreSQL, LLM integration |
-| 🛡️ **[Fraud Detection](https://github.com/tharunkumar-77/Fraud-detection)** | Credit card fraud classification with Random Forest | **scikit-learn**, ML |
-| ⏱️ **[How Online Are U?](https://github.com/tharunkumar-77/How-online-are-U)** | Browser extension that tracks site time and daily productivity | **JavaScript**, Chrome Extensions |
+## ✦ About Me
 
-## 🧭 Currently Leveling Up
+I'm **Tharun Kumar S**, an **AI & Machine Learning undergraduate** focused on **backend engineering** and growing into **AI engineering**. I enjoy designing APIs, working with databases, and turning experiments into useful applications.
 
-```text
-BACKEND ENGINEERING                  AI ENGINEERING
-[x] Python APIs                      [x] ML fundamentals & projects
-[>] Auth, SQL & testing              [>] Model integration and inference
-[>] Architecture & deployment        [>] RAG, evaluation & MLOps basics
-[>] DSA & system design              [>] Reliable AI-powered applications
+Most of my hands-on work so far is in **Python web backends**. I'm strengthening my foundations in authentication, databases, testing, and system design while exploring how ML models and LLMs fit into reliable products.
 
-[x] = worked with    [>] = learning / next focus
-```
+<details>
+<summary><b>⚡ What I'm building toward</b></summary>
+
+- **Backend:** well-structured REST APIs, secure authentication, database design, testing, deployment, and scalability.
+- **AI engineering:** model inference, LLM integration, retrieval-augmented generation, evaluation, and MLOps foundations.
+- **Problem solving:** algorithms, debugging, and building end-to-end applications.
+
+</details>
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Languages & Web**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,html,css&theme=dark" alt="Python, C++, Java, JavaScript, HTML, CSS" />
+
+<br/>
+
+**Backend, Databases & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,docker,git,github,vscode&theme=dark" alt="FastAPI, Flask, PostgreSQL, Docker, Git, GitHub, VS Code" />
+
+<br/>
+
+**Data, ML & API Development**
+
+<br/>
+
+<img src="https://img.shields.io/badge/scikit--learn-362045?style=for-the-badge&logo=scikitlearn&logoColor=F6C0FF" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-362045?style=for-the-badge&logo=pandas&logoColor=F6C0FF" alt="pandas" />
+<img src="https://img.shields.io/badge/REST_APIs-362045?style=for-the-badge&logoColor=F6C0FF" alt="REST APIs" />
+<img src="https://img.shields.io/badge/LLM_Integration-Learning-6F3291?style=for-the-badge&logoColor=white" alt="Learning LLM integration" />
+
+</div>
+
+## 🗂 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/PayForge_live"><img src="./assets/purple/payforge.svg" alt="Pixel illustration of a wallet for PayForge" width="100%" /></a>
+
+### 💳 [PayForge](https://github.com/tharunkumar-77/PayForge_live)
+
+Payment-backend prototype exploring **wallets, balanced ledger entries, idempotent transfers, and API workflows**.
+
+<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-2A1637?style=flat-square&logo=fastapi&logoColor=EFCBFF" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-2A1637?style=flat-square&logo=postgresql&logoColor=EFCBFF" alt="PostgreSQL" />
+
+**[View repository →](https://github.com/tharunkumar-77/PayForge_live)**
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><img src="./assets/purple/stock-analyzer.svg" alt="Pixel illustration of a stock chart for Stock Analyzer" width="100%" /></a>
+
+### 📈 [Stock Analyzer](https://github.com/tharunkumar-77/Stock-Analyzer-live)
+
+Flask stock research app with **price charts, investment scenarios, and optional FinBERT headline sentiment**.
+
+<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
+<img src="https://img.shields.io/badge/FinBERT-2A1637?style=flat-square&logoColor=EFCBFF" alt="FinBERT" />
+
+**[View repository →](https://github.com/tharunkumar-77/Stock-Analyzer-live) · [Try demo ↗](https://stock-analyzer-live-1.onrender.com/)**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Client_intelligence"><img src="./assets/purple/client-intelligence.svg" alt="Pixel illustration of an AI assistant for Client Intelligence" width="100%" /></a>
+
+### 🧠 [Client Intelligence](https://github.com/tharunkumar-77/Client_intelligence)
+
+**AI-assisted client intake, segmentation, notes, and workflows** with a Flask/PostgreSQL backend.
+
+<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
+<img src="https://img.shields.io/badge/Gemini-2A1637?style=flat-square&logoColor=EFCBFF" alt="Gemini" />
+
+**[View repository →](https://github.com/tharunkumar-77/Client_intelligence)**
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Fraud-detection"><img src="./assets/purple/fraud-detection.svg" alt="Pixel illustration of a shield and search icon for Fraud Detection" width="100%" /></a>
+
+### 🛡️ [Fraud Detection](https://github.com/tharunkumar-77/Fraud-detection)
+
+**Random Forest classification** with evaluation, saved model artifacts, and a Flask prediction API.
+
+<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-2A1637?style=flat-square&logo=scikitlearn&logoColor=EFCBFF" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/ML-2A1637?style=flat-square&logoColor=EFCBFF" alt="Machine Learning" />
+
+**[View repository →](https://github.com/tharunkumar-77/Fraud-detection)**
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📁 More projects</b></summary>
+
+**[How Online Are U?](https://github.com/tharunkumar-77/How-online-are-U)** is a privacy-focused Chrome extension that tracks website time and summarizes browsing habits locally with rule-based scoring.
+
+</details>
+
+## 🧩 Technical Foundations & Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**⚙️ Technical foundations**
+
+`Data Structures` `Algorithms` `OOP`
+
+`DBMS` `Operating Systems` `Computer Networks`
+
+`Python Backends` `REST APIs`
+
+</td>
+<td width="50%" valign="top">
+
+**🚀 Currently leveling up**
+
+`AI Engineering` `LLM Applications`
+
+`RAG & Evaluation` `MLOps Basics`
+
+`System Design` `Scalable Backends`
+
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tharunkumar-77&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="158" alt="Actual GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharunkumar-77&layout=compact&theme=tokyonight&hide_border=true" height="158" alt="Repository languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=tharunkumar-77&show_icons=true&hide_border=true&theme=midnight-purple&rank_icon=github" height="160" alt="GitHub stats from public contributions" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharunkumar-77&layout=compact&hide_border=true&theme=midnight-purple" height="160" alt="Languages used in repositories" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharunkumar-77&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Actual contribution activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharunkumar-77&bg_color=0D0B17&color=DDB7F8&line=B16AD7&point=F5D0FE&area=true&area_color=6C318F&hide_border=true" width="98%" alt="Live graph of real GitHub contributions" />
 
 </div>
 
-### 🐍 The Contribution Snake
+### 🐍 Contributions, Animated
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake moving through Tharun's real GitHub contributions" src="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake.svg" width="98%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/output/github-contribution-grid-snake-dark.svg" width="98%" alt="Contribution snake based on real GitHub activity"/>
 </picture>
 
-<sub>The snake is generated from real GitHub activity by a scheduled GitHub Action.</sub>
+<sub>Generated from actual GitHub contributions.</sub>
 
-<br/><br/>
+<br/>
 
-**Backend-first. AI-forward. Always building.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1000&color=D8A4F4&center=true&vCenter=true&width=700&height=42&lines=Backend-first.+AI-forward.+Always+building." alt="Backend-first. AI-forward. Always building." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=105&color=0:020617,45:1e40af,100:06b6d4" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=92&color=0:160822,50:5B267A,100:9D58BD" width="100%" alt="Purple wave footer" />
 
 </div>
