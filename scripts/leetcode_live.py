@@ -134,7 +134,7 @@ def render_frame(data, frame):
     for i, (label, value, hue) in enumerate([
         ("EASY", data["easy"], (50, 213, 218)),
         ("MEDIUM", data["medium"], (75, 162, 245)),
-        ("HARD", data["hard"], (117, 120, 247)),
+        ("HARD", data["hard"], (47, 109, 229)),
     ]):
         y = 65 + i * 29
         d.text((207, y), label, font=font(11, True), fill=(171, 208, 237))
@@ -180,7 +180,7 @@ def main():
     data = fetch_data()
     OUTPUT.mkdir(parents=True, exist_ok=True)
     stats_path = OUTPUT / "stats.json"
-    target = OUTPUT / "leetcode-live.gif"
+    target = OUTPUT / "leetcode-ocean-blue.gif"
     snapshot = json.dumps(data, sort_keys=True, separators=(",", ":"))
     if target.is_file() and stats_path.is_file() and stats_path.read_text().strip() == snapshot:
         print("Stats unchanged. Existing animated GIF is up to date.")
