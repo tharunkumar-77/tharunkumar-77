@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=D8A4F4&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+Aspiring+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=D8A4F4&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
 
 <br/>
 
