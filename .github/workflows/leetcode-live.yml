@@ -24,6 +24,10 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
+        with:
+          ref: main
+          fetch-depth: 0
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -39,10 +43,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/leetcode/leetcode-ocean-blue.gif assets/leetcode/stats.json
+          test -s assets/leetcode/leetcode-ocean-blue.gif
+          test -s assets/leetcode/stats.json
+          git add -- assets/leetcode/
           if git diff --cached --quiet; then
             echo "LeetCode stats unchanged; no commit needed."
           else
             git commit -m "chore(profile): refresh LeetCode activity card"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
