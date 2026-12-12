@@ -1,25 +1,27 @@
 <div align="center">
 
 <a href="https://github.com/tharunkumar-77">
-  <img src="./assets/purple/hero.svg" width="100%" alt="Tharun Kumar S - animated purple pixel-art night city profile banner" />
+  <img src="./assets/blue-black/hero.svg" width="100%" alt="Tharun Kumar S - animated black-and-blue pixel-art night city profile banner" />
 </a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=D8A4F4&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=72CDFF&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
 
 <br/>
 
-<a href="https://github.com/tharunkumar-77?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore_Repositories-261039?style=for-the-badge&logo=github&logoColor=white&labelColor=5B2776" /></a>
-<a href="https://stock-analyzer-live-1.onrender.com/"><img alt="Live Stock Analyzer" src="https://img.shields.io/badge/Live_Stock_Analyzer-261039?style=for-the-badge&logo=render&logoColor=white&labelColor=5B2776" /></a>
-<a href="https://leetcode.com/u/Tharun_kumar07/"><img alt="LeetCode profile" src="https://img.shields.io/badge/LeetCode-261039?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=5B2776" /></a>
-<a href="https://www.linkedin.com/in/tharun-kumar-s-2aa0933a1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-261039?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5B2776" /></a>
+<a href="https://github.com/tharunkumar-77?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore_Repositories-071A33?style=for-the-badge&logo=github&logoColor=white&labelColor=0B4E8C" /></a>
+<a href="https://stock-analyzer-live-1.onrender.com/"><img alt="Live Stock Analyzer" src="https://img.shields.io/badge/Live_Stock_Analyzer-071A33?style=for-the-badge&logo=render&logoColor=white&labelColor=0B4E8C" /></a>
+<a href="https://leetcode.com/u/Tharun_kumar07/"><img alt="LeetCode profile" src="https://img.shields.io/badge/LeetCode-071A33?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0B4E8C" /></a>
+<a href="https://www.linkedin.com/in/tharun-kumar-s-2aa0933a1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-071A33?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B4E8C" /></a>
 
 </div>
 
 ---
 
 ## ✦ About Me
+
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
 I'm **Tharun Kumar S**, an **AI & Machine Learning undergraduate** focused on **backend and AI engineering**. I enjoy designing APIs, working with databases, and turning experiments into useful applications.
 
@@ -35,6 +37,8 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </details>
 
 ## 🛠 Tech Stack
+
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
 <div align="center">
 
@@ -54,68 +58,70 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 
 <br/>
 
-<img src="https://img.shields.io/badge/scikit--learn-362045?style=for-the-badge&logo=scikitlearn&logoColor=F6C0FF" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/pandas-362045?style=for-the-badge&logo=pandas&logoColor=F6C0FF" alt="pandas" />
-<img src="https://img.shields.io/badge/REST_APIs-362045?style=for-the-badge&logoColor=F6C0FF" alt="REST APIs" />
-<img src="https://img.shields.io/badge/LLM_Integration-Learning-6F3291?style=for-the-badge&logoColor=white" alt="Learning LLM integration" />
+<img src="https://img.shields.io/badge/scikit--learn-0A203C?style=for-the-badge&logo=scikitlearn&logoColor=D3F2FF" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/pandas-0A203C?style=for-the-badge&logo=pandas&logoColor=D3F2FF" alt="pandas" />
+<img src="https://img.shields.io/badge/REST_APIs-0A203C?style=for-the-badge&logoColor=D3F2FF" alt="REST APIs" />
+<img src="https://img.shields.io/badge/LLM_Integration-Learning-125C99?style=for-the-badge&logoColor=white" alt="Learning LLM integration" />
 
 </div>
 
 ## 🗂 Featured Projects
 
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
+
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/tharunkumar-77/PayForge_live"><img src="./assets/purple/payforge.svg" alt="Pixel illustration of a wallet for PayForge" width="100%" /></a>
+<a href="https://github.com/tharunkumar-77/PayForge_live"><img src="./assets/blue-black/payforge.svg" alt="Pixel illustration of a wallet for PayForge" width="100%" /></a>
 
 <h3>💳 <a href="https://github.com/tharunkumar-77/PayForge_live">PayForge</a></h3>
 
 <p>Payment-backend prototype exploring <strong>wallets, balanced ledger entries, idempotent transfers, and API workflows</strong>.</p>
 
-<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-2A1637?style=flat-square&logo=fastapi&logoColor=EFCBFF" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PostgreSQL-2A1637?style=flat-square&logo=postgresql&logoColor=EFCBFF" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Python-071A33?style=flat-square&logo=python&logoColor=C7E9FF" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-071A33?style=flat-square&logo=fastapi&logoColor=C7E9FF" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-071A33?style=flat-square&logo=postgresql&logoColor=C7E9FF" alt="PostgreSQL" />
 
 <p><a href="https://github.com/tharunkumar-77/PayForge_live"><strong>View repository →</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><img src="./assets/purple/stock-analyzer.svg" alt="Pixel illustration of a stock chart for Stock Analyzer" width="100%" /></a>
+<a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><img src="./assets/blue-black/stock-analyzer.svg" alt="Pixel illustration of a stock chart for Stock Analyzer" width="100%" /></a>
 
 <h3>📈 <a href="https://github.com/tharunkumar-77/Stock-Analyzer-live">Stock Analyzer</a></h3>
 
 <p>Flask stock research app with <strong>price charts, investment scenarios, and optional FinBERT headline sentiment</strong>.</p>
 
-<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
-<img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
-<img src="https://img.shields.io/badge/FinBERT-2A1637?style=flat-square&logoColor=EFCBFF" alt="FinBERT" />
+<img src="https://img.shields.io/badge/Python-071A33?style=flat-square&logo=python&logoColor=C7E9FF" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-071A33?style=flat-square&logo=flask&logoColor=C7E9FF" alt="Flask" />
+<img src="https://img.shields.io/badge/FinBERT-071A33?style=flat-square&logoColor=C7E9FF" alt="FinBERT" />
 
 <p><a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><strong>View repository →</strong></a> · <a href="https://stock-analyzer-live-1.onrender.com/">Live demo ↗</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/tharunkumar-77/Client_intelligence"><img src="./assets/purple/client-intelligence.svg" alt="Pixel illustration of an AI assistant for Client Intelligence" width="100%" /></a>
+<a href="https://github.com/tharunkumar-77/Client_intelligence"><img src="./assets/blue-black/client-intelligence.svg" alt="Pixel illustration of an AI assistant for Client Intelligence" width="100%" /></a>
 
 <h3>🧠 <a href="https://github.com/tharunkumar-77/Client_intelligence">Client Intelligence</a></h3>
 
 <p><strong>AI-assisted client intake, segmentation, notes, and workflows</strong> with a Flask/PostgreSQL backend.</p>
 
-<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
-<img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
-<img src="https://img.shields.io/badge/Gemini-2A1637?style=flat-square&logoColor=EFCBFF" alt="Gemini" />
+<img src="https://img.shields.io/badge/Python-071A33?style=flat-square&logo=python&logoColor=C7E9FF" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-071A33?style=flat-square&logo=flask&logoColor=C7E9FF" alt="Flask" />
+<img src="https://img.shields.io/badge/Gemini-071A33?style=flat-square&logoColor=C7E9FF" alt="Gemini" />
 
 <p><a href="https://github.com/tharunkumar-77/Client_intelligence"><strong>View repository →</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/tharunkumar-77/Fraud-detection"><img src="./assets/purple/fraud-detection.svg" alt="Pixel illustration of a shield and search icon for Fraud Detection" width="100%" /></a>
+<a href="https://github.com/tharunkumar-77/Fraud-detection"><img src="./assets/blue-black/fraud-detection.svg" alt="Pixel illustration of a shield and search icon for Fraud Detection" width="100%" /></a>
 
 <h3>🛡️ <a href="https://github.com/tharunkumar-77/Fraud-detection">Fraud Detection</a></h3>
 
 <p><strong>Random Forest classification</strong> with evaluation, saved model artifacts, and a Flask prediction API.</p>
 
-<img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
-<img src="https://img.shields.io/badge/scikit--learn-2A1637?style=flat-square&logo=scikitlearn&logoColor=EFCBFF" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/ML-2A1637?style=flat-square&logoColor=EFCBFF" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Python-071A33?style=flat-square&logo=python&logoColor=C7E9FF" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-071A33?style=flat-square&logo=scikitlearn&logoColor=C7E9FF" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/ML-071A33?style=flat-square&logoColor=C7E9FF" alt="Machine Learning" />
 
 <p><a href="https://github.com/tharunkumar-77/Fraud-detection"><strong>View repository →</strong></a></p>
 </td>
@@ -130,6 +136,8 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </details>
 
 ## 🧩 Technical Foundations & Learning
+
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
 <table>
 <tr>
@@ -160,12 +168,14 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 
 ## 📊 GitHub Activity
 
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tharunkumar-77&show_icons=true&hide_border=true&theme=midnight-purple&rank_icon=github" height="160" alt="GitHub stats from public contributions" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharunkumar-77&layout=compact&hide_border=true&theme=midnight-purple" height="160" alt="Languages used in repositories" />
+<img src="https://github-readme-stats.vercel.app/api?username=tharunkumar-77&show_icons=true&hide_border=true&theme=github_dark&bg_color=050D1B&title_color=60A5FA&text_color=D7EEFF&icon_color=38BDF8&border_color=164D82&rank_icon=github" height="160" alt="GitHub stats from public contributions" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharunkumar-77&layout=compact&hide_border=true&theme=github_dark&bg_color=050D1B&title_color=60A5FA&text_color=D7EEFF&icon_color=38BDF8&border_color=164D82" height="160" alt="Languages used in repositories" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharunkumar-77&bg_color=0D0B17&color=DDB7F8&line=B16AD7&point=F5D0FE&area=true&area_color=6C318F&hide_border=true" width="98%" alt="Live graph of real GitHub contributions" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharunkumar-77&bg_color=030712&color=9EDCFF&line=3B82F6&point=7DD3FC&area=true&area_color=0B4E8C&hide_border=true" width="98%" alt="Live graph of real GitHub contributions" />
 
 </div>
 
@@ -185,6 +195,8 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 
 ## 🧠 LeetCode · Problem Solving
 
+<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
+
 <div align="center">
 
 <a href="https://leetcode.com/u/Tharun_kumar07/">
@@ -197,10 +209,10 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1000&color=D8A4F4&center=true&vCenter=true&width=700&height=42&lines=Backend-first.+AI-forward.+Always+building." alt="Backend-first. AI-forward. Always building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1000&color=72CDFF&center=true&vCenter=true&width=700&height=42&lines=Backend-first.+AI-forward.+Always+building." alt="Backend-first. AI-forward. Always building." />
 
 <p><a href="https://leetcode.com/u/Tharun_kumar07/">LeetCode</a> · <a href="https://www.linkedin.com/in/tharun-kumar-s-2aa0933a1/">LinkedIn</a> · <a href="https://github.com/tharunkumar-77?tab=repositories">GitHub Projects</a></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=92&color=0:160822,50:5B267A,100:9D58BD" width="100%" alt="Purple wave footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=92&color=0:02050C,38:07162C,75:0B4E8C,100:38BDF8" width="100%" alt="Black and blue gradient wave footer" />
 
 </div>
