@@ -66,56 +66,56 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/tharunkumar-77/PayForge_live"><img src="./assets/purple/payforge.svg" alt="Pixel illustration of a wallet for PayForge" width="100%" /></a>
 
-### 💳 [PayForge](https://github.com/tharunkumar-77/PayForge_live)
+<h3>💳 <a href="https://github.com/tharunkumar-77/PayForge_live">PayForge</a></h3>
 
-Payment-backend prototype exploring **wallets, balanced ledger entries, idempotent transfers, and API workflows**.
+<p>Payment-backend prototype exploring <strong>wallets, balanced ledger entries, idempotent transfers, and API workflows</strong>.</p>
 
 <img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-2A1637?style=flat-square&logo=fastapi&logoColor=EFCBFF" alt="FastAPI" />
 <img src="https://img.shields.io/badge/PostgreSQL-2A1637?style=flat-square&logo=postgresql&logoColor=EFCBFF" alt="PostgreSQL" />
 
-**[View repository →](https://github.com/tharunkumar-77/PayForge_live)**
+<p><a href="https://github.com/tharunkumar-77/PayForge_live"><strong>View repository →</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><img src="./assets/purple/stock-analyzer.svg" alt="Pixel illustration of a stock chart for Stock Analyzer" width="100%" /></a>
 
-### 📈 [Stock Analyzer](https://github.com/tharunkumar-77/Stock-Analyzer-live)
+<h3>📈 <a href="https://github.com/tharunkumar-77/Stock-Analyzer-live">Stock Analyzer</a></h3>
 
-Flask stock research app with **price charts, investment scenarios, and optional FinBERT headline sentiment**.
+<p>Flask stock research app with <strong>price charts, investment scenarios, and optional FinBERT headline sentiment</strong>.</p>
 
 <img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
 <img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
 <img src="https://img.shields.io/badge/FinBERT-2A1637?style=flat-square&logoColor=EFCBFF" alt="FinBERT" />
 
-**[View repository →](https://github.com/tharunkumar-77/Stock-Analyzer-live) · [Try demo ↗](https://stock-analyzer-live-1.onrender.com/)**
+<p><a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><strong>View repository →</strong></a> · <a href="https://stock-analyzer-live-1.onrender.com/">Live demo ↗</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/tharunkumar-77/Client_intelligence"><img src="./assets/purple/client-intelligence.svg" alt="Pixel illustration of an AI assistant for Client Intelligence" width="100%" /></a>
 
-### 🧠 [Client Intelligence](https://github.com/tharunkumar-77/Client_intelligence)
+<h3>🧠 <a href="https://github.com/tharunkumar-77/Client_intelligence">Client Intelligence</a></h3>
 
-**AI-assisted client intake, segmentation, notes, and workflows** with a Flask/PostgreSQL backend.
+<p><strong>AI-assisted client intake, segmentation, notes, and workflows</strong> with a Flask/PostgreSQL backend.</p>
 
 <img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
 <img src="https://img.shields.io/badge/Flask-2A1637?style=flat-square&logo=flask&logoColor=EFCBFF" alt="Flask" />
 <img src="https://img.shields.io/badge/Gemini-2A1637?style=flat-square&logoColor=EFCBFF" alt="Gemini" />
 
-**[View repository →](https://github.com/tharunkumar-77/Client_intelligence)**
+<p><a href="https://github.com/tharunkumar-77/Client_intelligence"><strong>View repository →</strong></a></p>
 </td>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/tharunkumar-77/Fraud-detection"><img src="./assets/purple/fraud-detection.svg" alt="Pixel illustration of a shield and search icon for Fraud Detection" width="100%" /></a>
 
-### 🛡️ [Fraud Detection](https://github.com/tharunkumar-77/Fraud-detection)
+<h3>🛡️ <a href="https://github.com/tharunkumar-77/Fraud-detection">Fraud Detection</a></h3>
 
-**Random Forest classification** with evaluation, saved model artifacts, and a Flask prediction API.
+<p><strong>Random Forest classification</strong> with evaluation, saved model artifacts, and a Flask prediction API.</p>
 
 <img src="https://img.shields.io/badge/Python-2A1637?style=flat-square&logo=python&logoColor=EFCBFF" alt="Python" />
 <img src="https://img.shields.io/badge/scikit--learn-2A1637?style=flat-square&logo=scikitlearn&logoColor=EFCBFF" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/ML-2A1637?style=flat-square&logoColor=EFCBFF" alt="Machine Learning" />
 
-**[View repository →](https://github.com/tharunkumar-77/Fraud-detection)**
+<p><a href="https://github.com/tharunkumar-77/Fraud-detection"><strong>View repository →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -133,24 +133,24 @@ Flask stock research app with **price charts, investment scenarios, and optional
 <tr>
 <td width="50%" valign="top">
 
-**⚙️ Technical foundations**
+<p><strong>⚙️ Technical foundations</strong></p>
 
-`Data Structures` `Algorithms` `OOP`
+<code>Data Structures</code> <code>Algorithms</code> <code>OOP</code>
 
-`DBMS` `Operating Systems` `Computer Networks`
+<code>DBMS</code> <code>Operating Systems</code> <code>Computer Networks</code>
 
-`Python Backends` `REST APIs`
+<code>Python Backends</code> <code>REST APIs</code>
 
 </td>
 <td width="50%" valign="top">
 
-**🚀 Currently leveling up**
+<p><strong>🚀 Currently leveling up</strong></p>
 
-`AI Engineering` `LLM Applications`
+<code>AI Engineering</code> <code>LLM Applications</code>
 
-`RAG & Evaluation` `MLOps Basics`
+<code>RAG & Evaluation</code> <code>MLOps Basics</code>
 
-`System Design` `Scalable Backends`
+<code>System Design</code> <code>Scalable Backends</code>
 
 </td>
 </tr>
