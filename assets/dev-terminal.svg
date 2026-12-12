@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="260" viewBox="0 0 1100 260" role="img" aria-labelledby="t d">
+<title id="t">Animated developer terminal</title><desc id="d">Animated lines describing backend development and learning AI engineering.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1224"/><stop offset="1" stop-color="#111e38"/></linearGradient><style>
+.txt{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:24px;fill:#cbd5e1}
+.prompt{fill:#38bdf8}.strong{fill:#a5f3fc}
+@media (prefers-reduced-motion: reduce){animate{display:none}}
+</style></defs>
+<rect x="1" y="1" width="1098" height="258" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+<path d="M1 51 H1099" stroke="#334155"/>
+<circle cx="28" cy="27" r="7" fill="#fb7185"/><circle cx="53" cy="27" r="7" fill="#fbbf24"/><circle cx="78" cy="27" r="7" fill="#34d399"/>
+<text x="550" y="35" text-anchor="middle" font-family="monospace" font-size="19" fill="#94a3b8">tharun@github — terminal</text>
+<text x="34" y="98" class="txt"><tspan class="prompt">tharun@dev:~$</tspan> cat direction.txt</text>
+<g><text x="35" y="144" class="txt"><tspan class="strong">01.</tspan>  Backend engineering: APIs, auth, databases</text><animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.07;0.17;0.84;0.96;1" dur="9s" repeatCount="indefinite"/></g>
+<g><text x="35" y="182" class="txt"><tspan class="strong">02.</tspan>  AI engineering: learning models to deployment</text><animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.20;0.30;0.84;0.96;1" dur="9s" repeatCount="indefinite"/></g>
+<g><text x="35" y="220" class="txt"><tspan class="strong">03.</tspan>  Current mission: build, test, ship, repeat</text><animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.35;0.45;0.84;0.96;1" dur="9s" repeatCount="indefinite"/></g>
+<rect x="796" y="230" width="13" height="23" rx="2" fill="#38bdf8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
