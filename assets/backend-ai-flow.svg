@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img" aria-labelledby="title desc">
+<title id="title">Backend to AI animated system pipeline</title><desc id="desc">Animated signals move from Backend APIs through an AI model layer to applications.</desc>
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0f172a"/><stop offset=".5" stop-color="#172554"/><stop offset="1" stop-color="#0f172a"/></linearGradient><linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="228" rx="18" fill="url(#bg2)" stroke="#334155" stroke-width="2"/>
+<text x="550" y="43" text-anchor="middle" font-family="ui-monospace,monospace" font-size="19" fill="#93c5fd" letter-spacing="2">THE DIRECTION I'M BUILDING TOWARD</text>
+<g fill="#0b1730" stroke="url(#border)" stroke-width="2">
+<rect x="52" y="78" width="260" height="110" rx="14"/><rect x="420" y="78" width="260" height="110" rx="14"/><rect x="788" y="78" width="260" height="110" rx="14"/>
+</g>
+<g font-family="ui-monospace,monospace" text-anchor="middle">
+<text x="182" y="124" fill="#e0f2fe" font-size="24" font-weight="bold">Backend APIs</text><text x="182" y="155" fill="#94a3b8" font-size="17">Python • FastAPI</text>
+<text x="550" y="124" fill="#e0f2fe" font-size="24" font-weight="bold">AI / ML Layer</text><text x="550" y="155" fill="#94a3b8" font-size="17">Learning • Integrating</text>
+<text x="918" y="124" fill="#e0f2fe" font-size="24" font-weight="bold">Real Products</text><text x="918" y="155" fill="#94a3b8" font-size="17">Test • Deploy • Improve</text>
+</g>
+<g stroke="#38bdf8" stroke-width="3" stroke-dasharray="9 12" fill="none">
+<path d="M314 135 H416"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.5s" repeatCount="indefinite"/></path>
+<path d="M682 135 H784"><animate attributeName="stroke-dashoffset" from="0" to="-42" dur="1.5s" repeatCount="indefinite"/></path>
+</g>
+<circle r="8" fill="#67e8f9"><animateMotion path="M314 135 H416" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle r="8" fill="#a5b4fc"><animateMotion path="M682 135 H784" dur="2.8s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="1020" cy="98" r="5" fill="#34d399"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
