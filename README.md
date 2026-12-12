@@ -135,19 +135,22 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center">
-<a href="https://github.com/tharunkumar-77/Vulnora"><img src="./assets/showcase/vulnora.svg" alt="Vulnora security scanner" width="100%" /></a>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Vulnora"><img src="./assets/blue-black/vulnora-accent.svg" alt="Vulnora security scanner" width="100%" /></a>
 
 <h3>🛡️ <a href="https://github.com/tharunkumar-77/Vulnora">Vulnora</a></h3>
 
-<p>ML-assisted DAST research prototype combining <strong>asynchronous vulnerability scanning and Random Forest false-positive triage</strong>. Under active development.</p>
+<p><strong>ML-assisted DAST scanner</strong> with asynchronous vulnerability checks and Random Forest false-positive triage.</p>
 
 <img src="https://img.shields.io/badge/Python-164E63?style=flat-square&logo=python&logoColor=E0F2FE" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-164E63?style=flat-square&logo=fastapi&logoColor=E0F2FE" alt="FastAPI" />
 <img src="https://img.shields.io/badge/scikit--learn-164E63?style=flat-square&logo=scikitlearn&logoColor=E0F2FE" alt="scikit-learn" />
 
+<img src="https://img.shields.io/badge/SECURITY_ML-0E7490?style=flat-square&logoColor=white" alt="SECURITY ML" />
+
 <p><a href="https://github.com/tharunkumar-77/Vulnora"><strong>View repository →</strong></a></p>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
