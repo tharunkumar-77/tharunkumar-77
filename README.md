@@ -12,6 +12,8 @@
 
 <a href="https://github.com/tharunkumar-77?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Explore_Repositories-261039?style=for-the-badge&logo=github&logoColor=white&labelColor=5B2776" /></a>
 <a href="https://stock-analyzer-live-1.onrender.com/"><img alt="Live Stock Analyzer" src="https://img.shields.io/badge/Live_Stock_Analyzer-261039?style=for-the-badge&logo=render&logoColor=white&labelColor=5B2776" /></a>
+<a href="https://leetcode.com/u/Tharun_kumar07/"><img alt="LeetCode profile" src="https://img.shields.io/badge/LeetCode-261039?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=5B2776" /></a>
+<a href="https://www.linkedin.com/in/tharun-kumar-s-2aa0933a1/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-261039?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5B2776" /></a>
 
 </div>
 
@@ -156,6 +158,24 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </tr>
 </table>
 
+## 🧠 Problem Solving · LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Tharun_kumar07/">
+  <img src="https://img.shields.io/badge/LEETCODE-THARUN_KUMAR07-6C318F?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=241532" alt="Visit Tharun's LeetCode profile" />
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Tharun_kumar07/">
+  <img src="https://leetcard.jacoblin.cool/Tharun_kumar07?ext=heatmap&font=Fira%20Code&border=0&radius=14&animation=true&colors=15091f,241532,f2d2ff,dbc0ed,bf7bf0,dd9af7,ae66d3,7f469d" width="610" alt="Live LeetCode solved-problem statistics and 52-week submission heatmap" />
+</a>
+
+<sub>Live problem-solving stats and submission heatmap, provided by LeetCode Stats Card. Updates depend on the external service and GitHub image caching.</sub>
+
+</div>
+
 ## 📊 GitHub Activity
 
 <div align="center">
@@ -182,6 +202,8 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1000&color=D8A4F4&center=true&vCenter=true&width=700&height=42&lines=Backend-first.+AI-forward.+Always+building." alt="Backend-first. AI-forward. Always building." />
+
+<p><a href="https://leetcode.com/u/Tharun_kumar07/">LeetCode</a> · <a href="https://www.linkedin.com/in/tharun-kumar-s-2aa0933a1/">LinkedIn</a> · <a href="https://github.com/tharunkumar-77?tab=repositories">GitHub Projects</a></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=92&color=0:160822,50:5B267A,100:9D58BD" width="100%" alt="Purple wave footer" />
 
