@@ -191,8 +191,6 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
   <img src="./assets/leetcode/leetcode-live.gif" width="480" alt="Animated, automatically refreshed LeetCode stats and real 52-week submission heatmap for Tharun_kumar07" />
 </a>
 
-<sub>✨ Animated stats + 52-week activity · Auto-refresh checks every 30 minutes · <a href="https://leetcode.com/u/Tharun_kumar07/">Open LeetCode</a></sub>
-
 </div>
 
 <div align="center">
