@@ -188,10 +188,10 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 <div align="center">
 
 <a href="https://leetcode.com/u/Tharun_kumar07/">
-  <img src="https://leetcard.jacoblin.cool/Tharun_kumar07?ext=heatmap&font=Fira%20Code&border=0&radius=14&animation=true&colors=15091f,241532,f2d2ff,dbc0ed,bf7bf0,dd9af7,ae66d3,7f469d" width="480" alt="LeetCode solved problems and submission activity" />
+  <img src="./assets/leetcode/leetcode-live.gif" width="480" alt="Animated, automatically refreshed LeetCode stats and real 52-week submission heatmap for Tharun_kumar07" />
 </a>
 
-<sub>View my <a href="https://leetcode.com/u/Tharun_kumar07/">LeetCode profile</a> · Live stats and submission activity</sub>
+<sub>✨ Animated stats + 52-week activity · Auto-refresh checks every 30 minutes · <a href="https://leetcode.com/u/Tharun_kumar07/">Open LeetCode</a></sub>
 
 </div>
 
