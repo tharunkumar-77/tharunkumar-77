@@ -21,7 +21,7 @@
 
 ## ✦ About Me
 
-I'm **Tharun Kumar S**, an **AI & Machine Learning undergraduate** focused on **backend engineering** and growing into **AI engineering**. I enjoy designing APIs, working with databases, and turning experiments into useful applications.
+I'm **Tharun Kumar S**, an **AI & Machine Learning undergraduate** focused on **backend and AI engineering**. I enjoy designing APIs, working with databases, and turning experiments into useful applications.
 
 Most of my hands-on work so far is in **Python web backends**. I'm strengthening my foundations in authentication, databases, testing, and system design while exploring how ML models and LLMs fit into reliable products.
 
@@ -158,24 +158,6 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </tr>
 </table>
 
-## 🧠 Problem Solving · LeetCode
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Tharun_kumar07/">
-  <img src="https://img.shields.io/badge/LEETCODE-THARUN_KUMAR07-6C318F?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=241532" alt="Visit Tharun's LeetCode profile" />
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/Tharun_kumar07/">
-  <img src="https://leetcard.jacoblin.cool/Tharun_kumar07?ext=heatmap&font=Fira%20Code&border=0&radius=14&animation=true&colors=15091f,241532,f2d2ff,dbc0ed,bf7bf0,dd9af7,ae66d3,7f469d" width="610" alt="Live LeetCode solved-problem statistics and 52-week submission heatmap" />
-</a>
-
-<sub>Live problem-solving stats and submission heatmap, provided by LeetCode Stats Card. Updates depend on the external service and GitHub image caching.</sub>
-
-</div>
-
 ## 📊 GitHub Activity
 
 <div align="center">
@@ -198,6 +180,22 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 </picture>
 
 <sub>Generated from actual GitHub contributions.</sub>
+
+</div>
+
+## 🧠 LeetCode · Problem Solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Tharun_kumar07/">
+  <img src="https://leetcard.jacoblin.cool/Tharun_kumar07?ext=heatmap&font=Fira%20Code&border=0&radius=14&animation=true&colors=15091f,241532,f2d2ff,dbc0ed,bf7bf0,dd9af7,ae66d3,7f469d" width="480" alt="LeetCode solved problems and submission activity" />
+</a>
+
+<sub>View my <a href="https://leetcode.com/u/Tharun_kumar07/">LeetCode profile</a> · Live stats and submission activity</sub>
+
+</div>
+
+<div align="center">
 
 <br/>
 
