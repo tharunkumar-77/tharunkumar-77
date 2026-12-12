@@ -69,22 +69,87 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 
 <img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/PayForge_live"><img src="./assets/blue-black/payforge-accent.svg" alt="Pixel illustration of a wallet for PayForge" width="100%" /></a>
 
-<a href="./showcase/vulnora.md"><img src="./assets/showcase/vulnora.svg" width="100%" alt="Vulnora, project 1 of 5" /></a>
+<h3>💳 <a href="https://github.com/tharunkumar-77/PayForge_live">PayForge</a></h3>
 
-**Vulnora · ML-assisted DAST engine**
+<p>Payment-backend prototype exploring <strong>wallets, balanced ledger entries, idempotent transfers, and API workflows</strong>.</p>
 
-Asynchronous web and API security testing with modular vulnerability checks.
-Random Forest triage for likely false positives; research prototype under active development.
+<img src="https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=D5FFF1" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=D5FFF1" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PostgreSQL-0F766E?style=flat-square&logo=postgresql&logoColor=D5FFF1" alt="PostgreSQL" />
 
-[View repository](https://github.com/tharunkumar-77/Vulnora) · [Open gallery](./showcase/vulnora.md)
+<img src="https://img.shields.io/badge/PAYMENTS-B7791F?style=flat-square&logoColor=white" alt="PAYMENTS" />
 
-[❮ Previous](./showcase/fraud-detection.md)　 ·　 **1 / 5**　 ·　 [Next ❯](./showcase/payforge.md)
+<p><a href="https://github.com/tharunkumar-77/PayForge_live"><strong>View repository →</strong></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><img src="./assets/blue-black/stock-analyzer-accent.svg" alt="Pixel illustration of a stock chart for Stock Analyzer" width="100%" /></a>
 
-[●](./showcase/vulnora.md)　[○](./showcase/payforge.md)　[○](./showcase/stock-analyzer.md)　[○](./showcase/client-intelligence.md)　[○](./showcase/fraud-detection.md)
+<h3>📈 <a href="https://github.com/tharunkumar-77/Stock-Analyzer-live">Stock Analyzer</a></h3>
 
-</div>
+<p>Flask stock research app with <strong>price charts, investment scenarios, and optional FinBERT headline sentiment</strong>.</p>
+
+<img src="https://img.shields.io/badge/Python-065F46?style=flat-square&logo=python&logoColor=C6FCE9" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-065F46?style=flat-square&logo=flask&logoColor=C6FCE9" alt="Flask" />
+<img src="https://img.shields.io/badge/FinBERT-065F46?style=flat-square&logoColor=C6FCE9" alt="FinBERT" />
+
+<img src="https://img.shields.io/badge/MARKET_DATA-0B8066?style=flat-square&logoColor=white" alt="MARKET DATA" />
+
+<p><a href="https://github.com/tharunkumar-77/Stock-Analyzer-live"><strong>View repository →</strong></a> · <a href="https://stock-analyzer-live-1.onrender.com/">Live demo ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Client_intelligence"><img src="./assets/blue-black/client-intelligence-accent.svg" alt="Pixel illustration of an AI assistant for Client Intelligence" width="100%" /></a>
+
+<h3>🧠 <a href="https://github.com/tharunkumar-77/Client_intelligence">Client Intelligence</a></h3>
+
+<p><strong>AI-assisted client intake, segmentation, notes, and workflows</strong> with a Flask/PostgreSQL backend.</p>
+
+<img src="https://img.shields.io/badge/Python-6041A3?style=flat-square&logo=python&logoColor=F4DEFF" alt="Python" />
+<img src="https://img.shields.io/badge/Flask-6041A3?style=flat-square&logo=flask&logoColor=F4DEFF" alt="Flask" />
+<img src="https://img.shields.io/badge/Gemini-6041A3?style=flat-square&logoColor=F4DEFF" alt="Gemini" />
+
+<img src="https://img.shields.io/badge/AI_WORKFLOWS-7549B0?style=flat-square&logoColor=white" alt="AI WORKFLOWS" />
+
+<p><a href="https://github.com/tharunkumar-77/Client_intelligence"><strong>View repository →</strong></a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Fraud-detection"><img src="./assets/blue-black/fraud-detection-accent.svg" alt="Pixel illustration of a shield and search icon for Fraud Detection" width="100%" /></a>
+
+<h3>🛡️ <a href="https://github.com/tharunkumar-77/Fraud-detection">Fraud Detection</a></h3>
+
+<p><strong>Random Forest classification</strong> with evaluation, saved model artifacts, and a Flask prediction API.</p>
+
+<img src="https://img.shields.io/badge/Python-9F3157?style=flat-square&logo=python&logoColor=FFE1E9" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-9F3157?style=flat-square&logo=scikitlearn&logoColor=FFE1E9" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/ML-9F3157?style=flat-square&logoColor=FFE1E9" alt="Machine Learning" />
+
+<img src="https://img.shields.io/badge/FRAUD_ML-C65B3D?style=flat-square&logoColor=white" alt="FRAUD ML" />
+
+<p><a href="https://github.com/tharunkumar-77/Fraud-detection"><strong>View repository →</strong></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center">
+<a href="https://github.com/tharunkumar-77/Vulnora"><img src="./assets/showcase/vulnora.svg" alt="Vulnora security scanner" width="100%" /></a>
+
+<h3>🛡️ <a href="https://github.com/tharunkumar-77/Vulnora">Vulnora</a></h3>
+
+<p>ML-assisted DAST research prototype combining <strong>asynchronous vulnerability scanning and Random Forest false-positive triage</strong>. Under active development.</p>
+
+<img src="https://img.shields.io/badge/Python-164E63?style=flat-square&logo=python&logoColor=E0F2FE" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-164E63?style=flat-square&logo=fastapi&logoColor=E0F2FE" alt="FastAPI" />
+<img src="https://img.shields.io/badge/scikit--learn-164E63?style=flat-square&logo=scikitlearn&logoColor=E0F2FE" alt="scikit-learn" />
+
+<p><a href="https://github.com/tharunkumar-77/Vulnora"><strong>View repository →</strong></a></p>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>📁 More projects</b></summary>
