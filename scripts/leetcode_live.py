@@ -77,6 +77,7 @@ def fetch_data():
                 "medium": counts["medium"],
                 "hard": counts["hard"],
                 "calendar": calendar,
+                "theme": "ocean-blue-v1",
             }
         except Exception as exc:
             problems.append(f"attempt {attempt + 1}: {exc}")
@@ -103,50 +104,50 @@ def color_blend(a, b, k):
     return tuple(int(a[i] + (b[i] - a[i]) * k) for i in range(3))
 
 def render_frame(data, frame):
-    img = Image.new("RGB", (WIDTH, HEIGHT), (17, 10, 30))
+    img = Image.new("RGB", (WIDTH, HEIGHT), (8, 19, 38))
     d = ImageDraw.Draw(img)
-    bg = (17, 10, 30)
-    edge = (94, 49, 126)
+    bg = (8, 19, 38)
+    edge = (42, 122, 204)
     d.rounded_rectangle((2, 2, WIDTH - 3, HEIGHT - 3), radius=17, fill=bg, outline=edge, width=2)
-    d.rounded_rectangle((12, 12, WIDTH - 13, HEIGHT - 13), radius=13, outline=(44, 28, 66), width=1)
+    d.rounded_rectangle((12, 12, WIDTH - 13, HEIGHT - 13), radius=13, outline=(19, 51, 86), width=1)
 
     # Subtle orbiting light and decorative pixels.
     position = 18 + (frame / 17) * (WIDTH - 36)
-    d.rounded_rectangle((int(position) - 18, 2, int(position) + 18, 4), radius=2, fill=(198, 118, 247))
+    d.rounded_rectangle((int(position) - 18, 2, int(position) + 18, 4), radius=2, fill=(64, 176, 248))
     for n in range(17):
         x = 32 + (n * 89) % 466
         y = 14 + (n * 29) % 18
         brightness = 0.23 + 0.6 * (0.5 + 0.5 * math.sin(frame * 0.43 + n * 1.5))
-        d.rectangle((x, y, x + 1, y + 1), fill=color_blend(bg, (201, 133, 245), brightness))
+        d.rectangle((x, y, x + 1, y + 1), fill=color_blend(bg, (83, 189, 250), brightness))
 
-    d.text((26, 18), "LEETCODE / LIVE", font=font(16, True), fill=(231, 188, 255))
-    d.text((344, 20), "AUTO SYNC", font=font(11, True), fill=(172, 127, 200))
+    d.text((26, 18), "LEETCODE / LIVE", font=font(16, True), fill=(191, 229, 255))
+    d.text((344, 20), "AUTO SYNC", font=font(11, True), fill=(133, 188, 225))
     pulse = 0.5 + 0.5 * math.sin(frame / 18 * math.pi * 2)
-    d.ellipse((495, 20, 506, 31), fill=color_blend((71, 42, 92), (215, 139, 255), pulse))
-    d.line((26, 49, 504, 49), fill=(70, 41, 94), width=1)
+    d.ellipse((495, 20, 506, 31), fill=color_blend((21, 57, 101), (107, 223, 255), pulse))
+    d.line((26, 49, 504, 49), fill=(42, 83, 129), width=1)
 
     # Genuine distinct accepted-problem totals, no artificial ticking count.
-    d.text((27, 56), str(data["total"]), font=font(46, True), fill=(244, 220, 255))
-    d.text((29, 109), "PROBLEMS SOLVED", font=font(10, True), fill=(181, 143, 211))
-    d.text((29, 128), "@Tharun_kumar07", font=font(10), fill=(138, 115, 166))
+    d.text((27, 56), str(data["total"]), font=font(46, True), fill=(221, 241, 255))
+    d.text((29, 109), "PROBLEMS SOLVED", font=font(10, True), fill=(136, 190, 232))
+    d.text((29, 128), "@Tharun_kumar07", font=font(10), fill=(112, 158, 194))
 
     for i, (label, value, hue) in enumerate([
-        ("EASY", data["easy"], (107, 222, 180)),
-        ("MEDIUM", data["medium"], (228, 169, 110)),
-        ("HARD", data["hard"], (241, 118, 170)),
+        ("EASY", data["easy"], (50, 213, 218)),
+        ("MEDIUM", data["medium"], (75, 162, 245)),
+        ("HARD", data["hard"], (117, 120, 247)),
     ]):
         y = 65 + i * 29
-        d.text((207, y), label, font=font(11, True), fill=(210, 190, 227))
-        d.text((458, y), str(value), font=font(12, True), fill=(242, 215, 255))
-        d.rounded_rectangle((278, y + 3, 440, y + 10), radius=4, fill=(48, 31, 65))
+        d.text((207, y), label, font=font(11, True), fill=(171, 208, 237))
+        d.text((458, y), str(value), font=font(12, True), fill=(220, 242, 255))
+        d.rounded_rectangle((278, y + 3, 440, y + 10), radius=4, fill=(25, 53, 84))
         share = min(1.0, value / max(data["total"], 1))
         animated = min(1.0, (frame + 4) / 10)
         amount = int(162 * share * animated)
         if amount:
             d.rounded_rectangle((278, y + 3, 278 + max(5, amount), y + 10), radius=3, fill=hue)
 
-    d.line((26, 159, 504, 159), fill=(69, 43, 93), width=1)
-    d.text((27, 167), "SUBMISSION ACTIVITY  /  LAST 52 WEEKS", font=font(11, True), fill=(188, 154, 212))
+    d.line((26, 159, 504, 159), fill=(34, 82, 134), width=1)
+    d.text((27, 167), "SUBMISSION ACTIVITY  /  LAST 52 WEEKS", font=font(11, True), fill=(148, 201, 237))
 
     calendar = data.get("calendar") or {}
     # Exactly 52 full Sunday-Saturday weeks; columns progress left to right.
@@ -159,19 +160,19 @@ def render_frame(data, frame):
             current = start + timedelta(days=week * 7 + day)
             count = calendar.get(current.isoformat(), 0)
             if current > today:
-                fill = (30, 20, 41)
+                fill = (15, 31, 50)
             else:
-                pal = [(45, 32, 58), (89, 47, 119), (130, 67, 171), (173, 93, 213), (222, 157, 247)]
+                pal = [(20, 44, 73), (20, 84, 145), (24, 124, 207), (54, 173, 244), (125, 215, 255)]
                 fill = pal[min(4, count if count < 4 else 4)]
             # A little glimmer moves across existing activity, without inventing activity.
             if count > 0 and abs(week - (frame * 3 % 52)) <= 1:
-                fill = color_blend(fill, (244, 205, 255), .26)
+                fill = color_blend(fill, (200, 238, 255), .26)
             x = 29 + week * (tile + gap)
             y = 188 + day * (tile + 2)
             d.rounded_rectangle((x, y, x + tile, y + tile), radius=1, fill=fill)
 
-    d.text((457, 189), "LESS", font=font(9), fill=(134, 111, 161))
-    for i, c in enumerate([(45, 32, 58), (89, 47, 119), (130, 67, 171), (173, 93, 213), (222, 157, 247)]):
+    d.text((457, 189), "LESS", font=font(9), fill=(126, 170, 210))
+    for i, c in enumerate([(20, 44, 73), (20, 84, 145), (24, 124, 207), (54, 173, 244), (125, 215, 255)]):
         d.rectangle((455 + i * 10, 206, 461 + i * 10, 213), fill=c)
     return img
 
