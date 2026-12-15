@@ -6,9 +6,10 @@ Never invents solved counts. A failed LeetCode query leaves the last card untouc
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
-import os
+import re
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone
@@ -34,6 +35,17 @@ query profile($username: String!) {
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "leetcode"
 WIDTH, HEIGHT = 530, 242
+README = ROOT / "README.md"
+IMAGE_URL = (
+    "https://raw.githubusercontent.com/tharunkumar-77/"
+    "tharunkumar-77/main/assets/leetcode/leetcode-ocean-blue.gif"
+)
+IMAGE_REF = re.compile(
+    r"(?:\./assets/leetcode/leetcode-ocean-blue\.gif"
+    r"|https://raw\.githubusercontent\.com/tharunkumar-77/"
+    r"tharunkumar-77/main/assets/leetcode/leetcode-ocean-blue\.gif)"
+    r"(?:\?v=[0-9a-f]{12})?"
+)
 
 def fetch_data():
     session = requests.Session()
@@ -64,12 +76,16 @@ def fetch_data():
             if total < sum(counts[k] for k in ("easy", "medium", "hard")):
                 raise RuntimeError("Inconsistent solved counts from LeetCode")
             raw_calendar = (person.get("userCalendar") or {}).get("submissionCalendar")
-            calendar = {}
-            if isinstance(raw_calendar, str) and raw_calendar.strip():
-                entries = json.loads(raw_calendar)
-                calendar = {datetime.fromtimestamp(int(ts), tz=timezone.utc).date().isoformat():
-                            max(0, int(value)) for ts, value in entries.items()}
-            # No fabricated stats, no timestamps in the snapshot: avoid empty update commits.
+            # Reject incomplete responses instead of blanking an existing heatmap.
+            if not isinstance(raw_calendar, str) or not raw_calendar.strip():
+                raise RuntimeError("LeetCode submission calendar is unavailable")
+            entries = json.loads(raw_calendar)
+            if not isinstance(entries, dict):
+                raise RuntimeError("Malformed LeetCode submission calendar")
+            calendar = {datetime.fromtimestamp(int(ts), tz=timezone.utc).date().isoformat():
+                        max(0, int(value)) for ts, value in entries.items()}
+            today_utc = datetime.now(timezone.utc).date()
+            # No fabricated counts or arbitrary timestamps in the snapshot.
             return {
                 "username": USERNAME,
                 "total": total,
@@ -77,7 +93,11 @@ def fetch_data():
                 "medium": counts["medium"],
                 "hard": counts["hard"],
                 "calendar": calendar,
-                "theme": "ocean-blue-v1",
+                "theme": "ocean-blue-v2",
+                # Refresh the rolling 52-week grid on weekly boundaries.
+                "week_ending": (
+                    today_utc + timedelta(days=(5 - today_utc.weekday()) % 7)
+                ).isoformat(),
             }
         except Exception as exc:
             problems.append(f"attempt {attempt + 1}: {exc}")
@@ -120,7 +140,7 @@ def render_frame(data, frame):
         brightness = 0.23 + 0.6 * (0.5 + 0.5 * math.sin(frame * 0.43 + n * 1.5))
         d.rectangle((x, y, x + 1, y + 1), fill=color_blend(bg, (83, 189, 250), brightness))
 
-    d.text((26, 18), "LEETCODE / LIVE", font=font(16, True), fill=(191, 229, 255))
+    d.text((26, 18), "LEETCODE / STATS", font=font(16, True), fill=(191, 229, 255))
     d.text((344, 20), "AUTO SYNC", font=font(11, True), fill=(133, 188, 225))
     pulse = 0.5 + 0.5 * math.sin(frame / 18 * math.pi * 2)
     d.ellipse((495, 20, 506, 31), fill=color_blend((21, 57, 101), (107, 223, 255), pulse))
@@ -182,18 +202,36 @@ def main():
     stats_path = OUTPUT / "stats.json"
     target = OUTPUT / "leetcode-ocean-blue.gif"
     snapshot = json.dumps(data, sort_keys=True, separators=(",", ":"))
-    if target.is_file() and stats_path.is_file() and stats_path.read_text().strip() == snapshot:
-        print("Stats unchanged. Existing animated GIF is up to date.")
+
+    # Every genuine data change gets a new README image URL. This avoids
+    # serving an older GIF from the GitHub image proxy's cache.
+    digest = hashlib.sha256(snapshot.encode("utf-8")).hexdigest()[:12]
+    image_url = f"{IMAGE_URL}?v={digest}"
+    before = README.read_text(encoding="utf-8")
+    after, replacements = IMAGE_REF.subn(image_url, before)
+    if replacements != 1:
+        raise RuntimeError(f"Expected one LeetCode image reference; found {replacements}")
+
+    old_snapshot = stats_path.read_text(encoding="utf-8").strip() if stats_path.exists() else None
+    stats_changed = old_snapshot != snapshot or not target.is_file()
+    readme_changed = before != after
+    if not stats_changed and not readme_changed:
+        print(f"LeetCode stats unchanged: {data['total']} solved. No commit needed.")
         return
-    frames = [render_frame(data, n) for n in range(18)]
-    frames[0].save(
-        target, format="GIF", save_all=True, append_images=frames[1:],
-        duration=110, loop=0, optimize=True, disposal=2,
-    )
-    stats_path.write_text(snapshot + "\n", encoding="utf-8")
-    print(f"Generated animated GIF from real LeetCode data: {data['total']} solved "
-          f"({data['easy']} easy, {data['medium']} medium, {data['hard']} hard).")
-    print(f"Output: {target} ({target.stat().st_size} bytes)")
+
+    if stats_changed:
+        frames = [render_frame(data, n) for n in range(18)]
+        frames[0].save(
+            target, format="GIF", save_all=True, append_images=frames[1:],
+            duration=110, loop=0, optimize=True, disposal=2,
+        )
+        stats_path.write_text(snapshot + "\n", encoding="utf-8")
+        print(f"Updated animated GIF from LeetCode: {data['total']} solved "
+              f"({data['easy']} easy, {data['medium']} medium, {data['hard']} hard).")
+        print(f"Output: {target} ({target.stat().st_size} bytes)")
+    if readme_changed:
+        README.write_text(after, encoding="utf-8")
+        print(f"Updated README GIF URL: v={digest}")
 
 if __name__ == "__main__":
     try:
