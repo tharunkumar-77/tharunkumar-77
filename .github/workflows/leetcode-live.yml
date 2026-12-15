@@ -1,11 +1,10 @@
 name: Refresh animated LeetCode stats
 
-# Three lightweight daily checks (08:43, 15:43, 22:43 IST), plus manual runs.
-# GitHub may delay or skip scheduled runs; use Run workflow for on-demand updates.
+# Check twice per hour. Scheduled GitHub Actions runs may be delayed
+# or occasionally skipped, but the next run will catch up automatically.
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '13 3,10,17 * * *'
+    - cron: '17,47 * * * *'
   push:
     paths:
       - 'scripts/leetcode_live.py'
