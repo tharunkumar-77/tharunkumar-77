@@ -152,6 +152,10 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
   <img src="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/main/assets/leetcode/leetcode-ocean-blue.gif?v=89575f0d7b96" width="480" alt="Animated, automatically refreshed LeetCode stats and real 52-week submission heatmap for Tharun_kumar07" />
 </a>
 
+<a href="https://github.com/tharunkumar-77/tharunkumar-77/actions/workflows/leetcode-live.yml">
+  <img src="https://img.shields.io/badge/Refresh_on_demand-102742?style=flat-square&logo=githubactions&logoColor=7DD3FC" alt="Open GitHub Actions to manually refresh LeetCode statistics" />
+</a>
+
 </div>
 
 <div align="center">
