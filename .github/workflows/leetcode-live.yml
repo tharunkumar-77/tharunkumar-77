@@ -1,9 +1,11 @@
 name: Refresh animated LeetCode stats
 
+# Three lightweight daily checks (08:43, 15:43, 22:43 IST), plus manual runs.
+# GitHub may delay or skip scheduled runs; use Run workflow for on-demand updates.
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '13 3,10,17 * * *'
   push:
     paths:
       - 'scripts/leetcode_live.py'
@@ -22,14 +24,14 @@ jobs:
     timeout-minutes: 8
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
         with:
           ref: main
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -39,13 +41,13 @@ jobs:
       - name: Fetch genuine LeetCode stats and render animated card
         run: python scripts/leetcode_live.py
 
-      - name: Publish card only when stats or activity have changed
+      - name: Publish fresh card and cache-busted README only when needed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           test -s assets/leetcode/leetcode-ocean-blue.gif
           test -s assets/leetcode/stats.json
-          git add -- assets/leetcode/
+          git add -- README.md assets/leetcode/leetcode-ocean-blue.gif assets/leetcode/stats.json
           if git diff --cached --quiet; then
             echo "LeetCode stats unchanged; no commit needed."
           else
