@@ -149,7 +149,7 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 <div align="center">
 
 <a href="https://leetcode.com/u/Tharun_kumar07/">
-  <img src="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/main/assets/leetcode/leetcode-ocean-blue.gif?v=baec83977453" width="480" alt="Animated, automatically refreshed LeetCode stats and real 52-week submission heatmap for Tharun_kumar07" />
+  <img src="https://raw.githubusercontent.com/tharunkumar-77/tharunkumar-77/main/assets/leetcode/leetcode-ocean-blue.gif?v=3ebb580e5738" width="480" alt="Animated, automatically refreshed LeetCode stats and real 52-week submission heatmap for Tharun_kumar07" />
 </a>
 
 </div>
