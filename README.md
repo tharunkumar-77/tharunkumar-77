@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=72CDFF&center=true&vCenter=true&width=760&height=45&lines=Backend+Developer+%E2%86%92+AI+Engineer;Python+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+PostgreSQL;Building+APIs+%26+real-world+AI-powered+apps;Learning.+Building.+Shipping.+Improving." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=72CDFF&center=true&vCenter=true&width=760&height=45&lines=AI+Engineer+%26+Backend+Developer;Python+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL;Model+inference+%E2%80%A2+Sentiment+analysis+%E2%80%A2+REST+APIs" alt="Animated typing introduction" />
 
 <br/>
 
@@ -23,18 +23,9 @@
 
 <img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
-I'm **Tharun Kumar S**, an **AI & Machine Learning undergraduate** focused on **backend and AI engineering**. I enjoy designing APIs, working with databases, and turning experiments into useful applications.
+I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer**. I build Python APIs for machine learning applications, including financial news sentiment analysis with **FinBERT** and fraud detection with **Random Forest**.
 
-Most of my hands-on work so far is in **Python web backends**. I'm strengthening my foundations in authentication, databases, testing, and system design while exploring how ML models and LLMs fit into reliable products.
-
-<details>
-<summary><b>⚡ What I'm building toward</b></summary>
-
-- **Backend:** well-structured REST APIs, secure authentication, database design, testing, deployment, and scalability.
-- **AI engineering:** model inference, LLM integration, retrieval-augmented generation, evaluation, and MLOps foundations.
-- **Problem solving:** algorithms, debugging, and building end-to-end applications.
-
-</details>
+During my internship at **IIITDM Kancheepuram**, I helped clean and label cybersecurity data and map examples to instructions for LLM training.
 
 ## 🛠 Tech Stack
 
@@ -61,7 +52,7 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 <img src="https://img.shields.io/badge/scikit--learn-0A203C?style=for-the-badge&logo=scikitlearn&logoColor=D3F2FF" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/pandas-0A203C?style=for-the-badge&logo=pandas&logoColor=D3F2FF" alt="pandas" />
 <img src="https://img.shields.io/badge/REST_APIs-0A203C?style=for-the-badge&logoColor=D3F2FF" alt="REST APIs" />
-<img src="https://img.shields.io/badge/LLM_Integration-Learning-125C99?style=for-the-badge&logoColor=white" alt="Learning LLM integration" />
+<img src="https://img.shields.io/badge/AI_Engineering-Model_Inference-125C99?style=for-the-badge&logoColor=white" alt="AI Engineering · Model Inference" />
 
 </div>
 
@@ -72,7 +63,7 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 | Project | Overview |
 | :--- | :--- |
 | **[Vulnora](https://github.com/tharunkumar-77/Vulnora)** | ML-assisted DAST scanner with asynchronous security checks and Random Forest false-positive triage. Research prototype. <br> `Python` · `FastAPI` · `scikit-learn` |
-| **[PayForge](https://github.com/tharunkumar-77/PayForge_live)** | Payment backend exploring wallets, balanced ledgers and idempotent transfers. <br> `Python` · `FastAPI` · `PostgreSQL` |
+| **[PayForge](https://github.com/tharunkumar-77/PayForge_live)** | Payment backend for wallets, balanced ledgers and idempotent transfers. <br> `Python` · `FastAPI` · `PostgreSQL` |
 | **[Stock Analyzer](https://github.com/tharunkumar-77/Stock-Analyzer-live)** | Stock research, investment scenarios and FinBERT sentiment analysis. [Live demo ↗](https://stock-analyzer-live-1.onrender.com/) <br> `Python` · `Flask` · `FinBERT` |
 | **[Client Intelligence](https://github.com/tharunkumar-77/Client_intelligence)** | AI-assisted client intake, segmentation, notes and workflows. <br> `Python` · `Flask` · `Gemini` |
 | **[Fraud Detection](https://github.com/tharunkumar-77/Fraud-detection)** | Random Forest classification with model evaluation and a prediction API. <br> `Python` · `scikit-learn` · `Flask` |
@@ -83,37 +74,6 @@ Most of my hands-on work so far is in **Python web backends**. I'm strengthening
 **[How Online Are U?](https://github.com/tharunkumar-77/How-online-are-U)** — Privacy-focused Chrome extension for local website time tracking.
 
 </details>
-
-## 🧩 Technical Foundations & Learning
-
-<img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<p><strong>⚙️ Technical foundations</strong></p>
-
-<code>Data Structures</code> <code>Algorithms</code> <code>OOP</code>
-
-<code>DBMS</code> <code>Operating Systems</code> <code>Computer Networks</code>
-
-<code>Python Backends</code> <code>REST APIs</code>
-
-</td>
-<td width="50%" valign="top">
-
-<p><strong>🚀 Currently leveling up</strong></p>
-
-<code>AI Engineering</code> <code>LLM Applications</code>
-
-<code>RAG & Evaluation</code> <code>MLOps Basics</code>
-
-<code>System Design</code> <code>Scalable Backends</code>
-
-</td>
-</tr>
-</table>
 
 ## 📊 GitHub Activity
 
