@@ -25,7 +25,7 @@
 
 I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer** with a background in artificial intelligence and machine learning. I enjoy building applications that bring AI into everyday workflows.
 
-During my internship at **IIITDM Kancheepuram**, I worked on data preparation for large language models in cybersecurity.
+I have experience preparing data for cybersecurity-focused large language models through my internship at **IIITDM Kancheepuram**.
 
 ## 🛠 Tech Stack
 
