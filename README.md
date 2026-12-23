@@ -23,7 +23,7 @@
 
 <img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
-I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer** with a background in artificial intelligence and machine learning. I enjoy building applications that bring AI into everyday workflows.
+I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer** with a background in artificial intelligence and machine learning. I’m eager to work with others on practical projects and open to new opportunities in AI and backend development.
 
 I have experience preparing data for cybersecurity-focused large language models through my internship at **IIITDM Kancheepuram**.
 
