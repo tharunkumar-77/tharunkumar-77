@@ -43,17 +43,6 @@ I have experience preparing data for cybersecurity-focused large language models
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,docker,git,github,vscode&theme=dark" alt="FastAPI, Flask, PostgreSQL, Docker, Git, GitHub, VS Code" />
 
-<br/>
-
-**Data, ML & API Development**
-
-<br/>
-
-<img src="https://img.shields.io/badge/scikit--learn-0A203C?style=for-the-badge&logo=scikitlearn&logoColor=D3F2FF" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/pandas-0A203C?style=for-the-badge&logo=pandas&logoColor=D3F2FF" alt="pandas" />
-<img src="https://img.shields.io/badge/REST_APIs-0A203C?style=for-the-badge&logoColor=D3F2FF" alt="REST APIs" />
-<img src="https://img.shields.io/badge/AI_Engineering-Model_Inference-125C99?style=for-the-badge&logoColor=white" alt="AI Engineering · Model Inference" />
-
 </div>
 
 ## 🗂 Featured Projects
