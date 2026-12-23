@@ -23,9 +23,9 @@
 
 <img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
-I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer**. I build Python APIs for machine learning applications, including financial news sentiment analysis with **FinBERT** and fraud detection with **Random Forest**.
+I'm **Tharun Kumar S**, an **AI Engineer & Backend Developer** with a background in artificial intelligence and machine learning. I enjoy building applications that bring AI into everyday workflows.
 
-During my internship at **IIITDM Kancheepuram**, I helped clean and label cybersecurity data and map examples to instructions for LLM training.
+During my internship at **IIITDM Kancheepuram**, I worked on data preparation for large language models in cybersecurity.
 
 ## 🛠 Tech Stack
 
