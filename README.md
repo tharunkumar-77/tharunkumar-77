@@ -64,20 +64,18 @@ I have experience preparing data for cybersecurity-focused large language models
 
 </details>
 
-## 🔎 Inside the Code
+## 📊 GitHub Activity
 
 <img src="./assets/blue-black/section-divider.svg" width="100%" alt="" />
 
-**[What happens when 100 withdrawals hit the same wallet?](https://github.com/tharunkumar-77/PayForge_live/blob/2de790cf81c59f8eec032867633a66449addf4ba/tests/test_withdrawal_concurrency.py#L10-L103)**<br>
-The PayForge test starts with 10,000 and checks that no more than 12 withdrawals of 800 succeed.
+<div align="center">
 
-**[How does the fraud model decide which transactions to flag?](https://github.com/tharunkumar-77/Fraud-detection/blob/7144275b5dd79388bc898ab2f3313f54c69ae5ee/train_fraud_model.py#L77-L99)**<br>
-I compare precision and recall across eight thresholds and save the one with the highest F1 score.
+<img src="https://github-stats-extended.vercel.app/api?username=tharunkumar-77&show_icons=true&hide_border=true&theme=github_dark&bg_color=050D1B&title_color=60A5FA&text_color=D7EEFF&icon_color=38BDF8&border_color=164D82&rank_icon=github" height="160" alt="GitHub stats from public contributions" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tharunkumar-77&layout=compact&hide_border=true&theme=github_dark&bg_color=050D1B&title_color=60A5FA&text_color=D7EEFF&icon_color=38BDF8&border_color=164D82" height="160" alt="Languages used in repositories" />
 
-**[How do headlines become a single sentiment score?](https://github.com/tharunkumar-77/Stock-Analyzer-live/blob/d70d6739c31960480b9ebc66c1475726e093d35c/app.py#L103-L150)**<br>
-Stock Analyzer weights each FinBERT prediction by its confidence and averages the scores across headlines.
+</div>
 
-## 🐍 Contributions, Animated
+### 🐍 Contributions, Animated
 
 <div align="center">
 
