@@ -19,6 +19,7 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.repository == 'tharunkumar-77/tharunkumar-77' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -40,17 +41,55 @@ jobs:
       - name: Fetch genuine LeetCode stats and render animated card
         run: python scripts/leetcode_live.py
 
-      - name: Publish fresh card and cache-busted README only when needed
+      - name: Record daily LeetCode totals and publish card changes
+        env:
+          TZ: Asia/Kolkata
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           test -s assets/leetcode/leetcode-ocean-blue.gif
           test -s assets/leetcode/stats.json
-          git add -- README.md assets/leetcode/leetcode-ocean-blue.gif assets/leetcode/stats.json
+
+          # Keep one cumulative snapshot per IST day, even on rest days.
+          python - <<'PY'
+          from collections import deque
+          import csv
+          import json
+          from datetime import datetime
+          from pathlib import Path
+
+          folder = Path("assets/leetcode")
+          stats = json.loads((folder / "stats.json").read_text())
+          history = folder / "daily.csv"
+          now = datetime.now().astimezone().isoformat(timespec="seconds")
+          keys = ["total", "easy", "medium", "hard"]
+          columns = ["checked_at_ist", *keys]
+          last = None
+          if history.exists():
+              with history.open(newline="") as f:
+                  reader = csv.DictReader(f)
+                  if reader.fieldnames != columns:
+                      raise ValueError("Unexpected daily.csv header")
+                  rows = deque(reader, maxlen=1)
+                  last = rows[0] if rows else None
+          if not last or last["checked_at_ist"][:10] != now[:10]:
+              with history.open("a", newline="") as f:
+                  writer = csv.writer(f, lineterminator="\n")
+                  if not f.tell():
+                      writer.writerow(columns)
+                  writer.writerow([now, *(int(stats[k]) for k in keys)])
+          PY
+
+          git add -- README.md assets/leetcode/leetcode-ocean-blue.gif assets/leetcode/stats.json assets/leetcode/daily.csv
           if git diff --cached --quiet; then
-            echo "LeetCode stats unchanged; no commit needed."
+            echo "Daily snapshot exists and the card is current."
+            exit 0
+          elif ! git diff --cached --quiet -- assets/leetcode/daily.csv; then
+            git commit --author="tharunkumar-77 <251607660+tharunkumar-77@users.noreply.github.com>" \
+              -m "chore(leetcode): record automated daily progress snapshot"
           else
             git commit -m "chore(profile): refresh LeetCode activity card"
-            git pull --rebase origin main
-            git push origin HEAD:main
           fi
+          git pull --rebase origin main
+          git push origin HEAD:main
